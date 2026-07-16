@@ -128,7 +128,8 @@ I'm a passionate **Full-Stack Developer from India**, currently pursuing my B.Te
 
 📧 **Email:** [prasadaditya389@gmail.com](mailto:prasadaditya389@gmail.com)
 💼 **LinkedIn:** [linkedin.com/in/aditya-prasad20](https://www.linkedin.com/in/aditya-prasad20/)
-📱 **Mobile:** +91 9708768073
+
+📱 **Mobile:** +91 9117230509
 
 ---
 
